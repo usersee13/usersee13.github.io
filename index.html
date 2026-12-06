@@ -3,228 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Raka (usersee13) — Web, Automation & Scraping Developer</title>
+  <title>Raka (usersee13) — Web, Bot &amp; Automation Developer</title>
   <meta name="description" content="Jasa pembuatan website UMKM, web scraping Python, bot Telegram/Discord, dan automasi bisnis oleh Raka (usersee13).">
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --card: #121826;
-      --border: #1f2937;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #38bdf8;
-      --accent-hover: #0ea5e9;
-      --green: #34d399;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 0 20px;
-    }
-    .container { max-width: 960px; margin: 0 auto; }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 24px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.02em; }
-    .brand span { color: var(--accent); }
-    .lang-btn {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 6px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-    .lang-btn:hover { border-color: var(--accent); }
-    .hero { padding: 64px 0 48px; }
-    .badge {
-      display: inline-block;
-      background: rgba(52, 211, 153, 0.12);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.3);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-bottom: 16px; letter-spacing: -0.03em; }
-    .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin-bottom: 28px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 10px;
-      font-weight: 600;
-      text-decoration: none;
-      font-size: 0.95rem;
-      transition: 0.15s ease;
-    }
-    .btn-primary { background: var(--accent); color: #082f49; }
-    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
-    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
-    .btn-secondary:hover { border-color: var(--accent); }
-    section { padding: 40px 0; }
-    h2 { font-size: 1.5rem; margin-bottom: 20px; letter-spacing: -0.02em; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .card h3 { font-size: 1.1rem; }
-    .card p { color: var(--muted); font-size: 0.93rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; }
-    .tag {
-      font-size: 0.75rem;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.1);
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-    .card a.link { color: var(--accent); text-decoration: none; font-size: 0.88rem; font-weight: 600; margin-top: 4px; }
-    .card a.link:hover { text-decoration: underline; }
-    .contact-box {
-      background: linear-gradient(135deg, #121826, #0f172a);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px;
-      text-align: center;
-      margin: 24px 0 56px;
-    }
-    .contact-box p { color: var(--muted); margin: 8px auto 22px; max-width: 560px; }
-    .contact-box .cta-row { justify-content: center; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0 40px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-    [data-lang="en"] { display: none; }
-    body.en [data-lang="id"] { display: none; }
-    body.en [data-lang="en"] { display: block; }
-    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">raka<span>.dev</span></div>
-      <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN / ID</button>
-    </header>
-
-    <div class="hero">
-      <div class="badge">
-        <span data-lang="id">Open untuk Proyek Freelance & UMKM</span>
-        <span data-lang="en">Available for Freelance & Automation Projects</span>
-      </div>
-      <h1 data-lang="id">Website Bisnis, Automasi & Web Scraping yang Siap Pakai.</h1>
-      <h1 data-lang="en">Practical Websites, Python Automation & Web Scraping.</h1>
-      <p class="subtitle" data-lang="id">
-        Saya Raka (usersee13), developer spesialis landing page UMKM, script scraping data, bot Telegram/Discord, dan aplikasi kasir/inventaris custom. Pengerjaan cepat, rapi, dan langsung bisa dipakai.
-      </p>
-      <p class="subtitle" data-lang="en">
-        I'm Raka (usersee13), a developer building clean business websites, Python web scrapers, Telegram/Discord bots, and custom inventory/POS apps. Fast turnaround, reliable code, ready to deploy.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://t.me/usernamesee13" target="_blank" rel="noopener">Telegram @usernamesee13</a>
-        <a class="btn btn-secondary" href="mailto:rakafardiansyah63@gmail.com">Email: rakafardiansyah63@gmail.com</a>
-        <a class="btn btn-secondary" href="https://github.com/usersee13" target="_blank" rel="noopener">GitHub</a>
+  <nav class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#">usersee13<span>.dev</span></a>
+      <div class="nav-links">
+        <a href="#services" data-lang="id">Layanan</a>
+        <a href="#services" data-lang="en">Services</a>
+        <a href="#projects" data-lang="id">Proyek</a>
+        <a href="#projects" data-lang="en">Projects</a>
+        <a href="#process" data-lang="id">Alur Kerja</a>
+        <a href="#process" data-lang="en">Process</a>
+        <button class="lang-btn" onclick="toggleLang()" id="langBtn">EN / ID</button>
       </div>
     </div>
+  </nav>
 
-    <section>
-      <h2 data-lang="id">Layanan Utama</h2>
-      <h2 data-lang="en">Services</h2>
-      <div class="grid">
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge"><span class="dot"></span><span data-lang="id">Tersedia untuk proyek baru &middot; Respon cepat</span><span data-lang="en">Available for new projects &middot; Fast turnaround</span></div>
+      <h1 data-lang="id">Bangun <span class="grad">Website, Bot &amp; Automasi</span> yang Langsung Jalan untuk Bisnis Anda.</h1>
+      <h1 data-lang="en">Build <span class="grad">Websites, Bots &amp; Automation</span> That Ship Fast and Work Reliably.</h1>
+      <p class="lead" data-lang="id">Saya Raka (usersee13) — developer freelance fokus di website UMKM cepat, Python web scraping, bot Telegram/Discord, dan sistem kasir/inventaris. Harga transparan, demo dulu, beres cepat.</p>
+      <p class="lead" data-lang="en">I'm Raka (usersee13) — freelance developer specializing in fast business websites, Python web scraping, Telegram/Discord bots, and POS/inventory tools. Transparent pricing, rapid prototypes.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://t.me/usernamesee13" target="_blank" rel="noopener"><span data-lang="id">Chat Telegram (@usernamesee13)</span><span data-lang="en">Message on Telegram</span></a>
+        <a class="btn btn-secondary" href="mailto:rakafardiansyah63@gmail.com">Email</a>
+        <a class="btn btn-secondary" href="https://github.com/usersee13" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>24–72h</strong><span data-lang="id">Estimasi Demo Awal</span><span data-lang="en">Initial Prototype</span></div>
+        <div class="stat"><strong>100%</strong><span data-lang="id">Kode Bersih &amp; Milik Anda</span><span data-lang="en">Clean Owned Code</span></div>
+        <div class="stat"><strong>ID / EN</strong><span data-lang="id">Komunikasi Fleksibel</span><span data-lang="en">Bilingual Support</span></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sec-head">
+        <h2 data-lang="id">Layanan Utama</h2>
+        <h2 data-lang="en">Core Services</h2>
+        <p data-lang="id">Solusi teknis praktis tanpa ribet, bisa mulai dari skala kecil.</p>
+        <p data-lang="en">Practical engineering tailored for businesses and founders.</p>
+      </div>
+      <div class="grid-3">
         <div class="card">
-          <h3 data-lang="id">Website & Landing Page</h3>
-          <h3 data-lang="en">Websites & Landing Pages</h3>
-          <p data-lang="id">Company profile, katalog produk UMKM, web top-up, hingga dashboard web responsif dan ringan.</p>
-          <p data-lang="en">Fast, responsive business websites, product catalogs, landing pages, and lightweight web dashboards.</p>
-          <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Python Flask</span><span class="tag">Responsive</span></div>
+          <div class="card-top"><span class="icon">&#127760;</span><span class="pill" data-lang="id">Populer</span><span class="pill" data-lang="en">Popular</span></div>
+          <h3 data-lang="id">Website UMKM &amp; Landing Page</h3>
+          <h3 data-lang="en">Business Websites &amp; Landing Pages</h3>
+          <p data-lang="id">Website katalog, profil bisnis, atau landing page mobile-friendly, cepat dibuka, dan siap terima order via WhatsApp/Telegram.</p>
+          <p data-lang="en">Fast, responsive company profiles, catalogs, and landing pages optimized for mobile conversion.</p>
+          <div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Responsive</span><span class="tag">SEO</span></div>
         </div>
         <div class="card">
-          <h3 data-lang="id">Web Scraping & Data</h3>
-          <h3 data-lang="en">Web Scraping & Data Extraction</h3>
-          <p data-lang="id">Ambil data harga, produk, atau listing secara otomatis ke Excel, CSV, Google Sheets, atau database.</p>
-          <p data-lang="en">Automated extraction of listings, prices, and leads exported cleanly to Excel, CSV, Sheets, or JSON.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">BeautifulSoup</span><span class="tag">Playwright</span></div>
+          <div class="card-top"><span class="icon">&#129302;</span><span class="pill">Automation</span></div>
+          <h3 data-lang="id">Bot Telegram, Discord &amp; Notifikasi</h3>
+          <h3 data-lang="en">Telegram &amp; Discord Bots</h3>
+          <p data-lang="id">Bot order otomatis, monitoring harga/stok, alert laporan harian, hingga integrasi API &amp; database 24/7.</p>
+          <p data-lang="en">Custom bots for order flows, price/stock monitoring, scheduled alerts, and 24/7 API workflows.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Telegram API</span><span class="tag">Webhook</span></div>
         </div>
         <div class="card">
-          <h3 data-lang="id">Bot & Automasi Workflow</h3>
-          <h3 data-lang="en">Bots & Workflow Automation</h3>
-          <p data-lang="id">Bot Telegram/Discord, notifikasi otomatis, monitoring harga/stok, dan script cron untuk hemat waktu kerja.</p>
-          <p data-lang="en">Telegram/Discord bots, scheduled alerts, price/stock monitors, and custom scripts to eliminate manual work.</p>
-          <div class="tags"><span class="tag">Telegram Bot</span><span class="tag">REST API</span><span class="tag">Cron</span></div>
-        </div>
-        <div class="card">
-          <h3 data-lang="id">Aplikasi Kasir & Inventaris</h3>
-          <h3 data-lang="en">Custom POS & Inventory Apps</h3>
-          <p data-lang="id">Sistem pencatatan stok & penjualan untuk toko/UMKM dengan laporan Excel dan kontrol akses kasir.</p>
-          <p data-lang="en">Tailored stock management and POS tools for small businesses with Excel reports and audit controls.</p>
-          <div class="tags"><span class="tag">Desktop .exe</span><span class="tag">Web App</span><span class="tag">SQLite</span></div>
+          <div class="card-top"><span class="icon">&#128202;</span><span class="pill">Data</span></div>
+          <h3 data-lang="id">Web Scraping &amp; Olah Data</h3>
+          <h3 data-lang="en">Web Scraping &amp; Data Pipelines</h3>
+          <p data-lang="id">Ambil data produk, harga kompetitor, atau direktori bisnis secara otomatis ke CSV, Excel, atau Google Sheets.</p>
+          <p data-lang="en">Automated extraction of catalogs, competitor pricing, and leads directly into CSV, Excel, or Sheets.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Playwright</span><span class="tag">Excel/CSV</span></div>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2 data-lang="id">Portofolio Proyek</h2>
-      <h2 data-lang="en">Featured Projects</h2>
-      <div class="grid">
+    <section id="projects">
+      <div class="sec-head">
+        <h2 data-lang="id">Proyek Pilihan</h2>
+        <h2 data-lang="en">Selected Projects</h2>
+        <p data-lang="id">Beberapa karya nyata yang sudah dibangun dan digunakan.</p>
+        <p data-lang="en">Real-world applications built and shipped.</p>
+      </div>
+      <div class="grid-2">
         <div class="card">
-          <h3>WarungStock</h3>
-          <p data-lang="id">Aplikasi manajemen inventaris UMKM multi-platform (Web Flask, Desktop Windows .exe, dan Android .apk) dengan laporan Excel otomatis dan grafik stok.</p>
-          <p data-lang="en">Multi-platform SME inventory management app (Flask Web, Windows .exe, Android .apk) featuring automated Excel reports and stock analytics.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Excel Export</span><span class="tag">Desktop/Android</span></div>
+          <div class="card-top"><h3>Kasir-POS-System</h3><span class="pill">Python POS</span></div>
+          <p data-lang="id">Aplikasi kasir (Point-of-Sale) berbasis Python dengan mode Terminal &amp; Desktop GUI, dilengkapi pencatatan transaksi anti-fraud dan laporan stok.</p>
+          <p data-lang="en">Python Point-of-Sale application supporting both Terminal and Desktop GUI modes with anti-fraud transaction tracking.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Desktop GUI</span><span class="tag">SQLite</span><span class="tag">POS</span></div>
         </div>
         <div class="card">
-          <h3>KasirKu</h3>
-          <p data-lang="id">Aplikasi kasir (POS) berbasis Python dengan mode Terminal & GUI Desktop, dilengkapi fitur kontrol & pencatatan anti-kecurangan kasir.</p>
-          <p data-lang="en">Python Point-of-Sale (POS) application with both Terminal and Desktop GUI modes, built with anti-fraud transaction tracking.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Desktop GUI</span><span class="tag">POS</span></div>
+          <div class="card-top"><h3>Web Top-Up Party Serius</h3><span class="pill">Web App</span></div>
+          <p data-lang="id">Website katalog dan layanan top-up game dengan antarmuka modern, ringan, dan nyaman diakses dari HP maupun desktop.</p>
+          <p data-lang="en">Game top-up storefront web app built with a fast, modern, mobile-friendly interface.</p>
+          <div class="tags"><span class="tag">Frontend</span><span class="tag">Responsive UI</span><span class="tag"><a href="https://github.com/usersee13/Web-TopUp-Party-Serius" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">GitHub &rarr;</a></span></div>
         </div>
-        <div class="card">
-          <h3>Web Top-Up Party Serius</h3>
-          <p data-lang="id">Website katalog dan layanan top-up game dengan antarmuka modern yang cepat diakses dari HP maupun desktop.</p>
-          <p data-lang="en">Game top-up storefront web app built with a fast, mobile-friendly interface.</p>
-          <a class="link" href="https://github.com/usersee13/Web-TopUp-Party-Serius" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
-          <div class="tags"><span class="tag">Web</span><span class="tag">Frontend</span><span class="tag">GitHub</span></div>
-        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="sec-head">
+        <h2 data-lang="id">Alur Kerja Transparan</h2>
+        <h2 data-lang="en">Simple, Safe Process</h2>
+      </div>
+      <div class="steps">
+        <div class="card"><span class="step-num">01 / BRIEF</span><h3 data-lang="id">Diskusi Gratis</h3><h3 data-lang="en">Free Scoping</h3><p data-lang="id">Kirim kebutuhan singkat via Telegram/Email, dapatkan estimasi waktu &amp; biaya jelas.</p><p data-lang="en">Share your requirements and get a clear timeline and fixed quote.</p></div>
+        <div class="card"><span class="step-num">02 / DEAL</span><h3 data-lang="id">DP / Escrow Aman</h3><h3 data-lang="en">Safe Milestone</h3><p data-lang="id">Sepakati fitur, mulai pengerjaan dengan DP/escrow agar aman untuk kedua pihak.</p><p data-lang="en">Lock scope and start development with clear milestone protection.</p></div>
+        <div class="card"><span class="step-num">03 / SHIP</span><h3 data-lang="id">Demo &amp; Serah Terima</h3><h3 data-lang="en">Demo &amp; Handover</h3><p data-lang="id">Review hasil demo, revisi ringan sesuai brief, lalu serah terima penuh kode + panduan.</p><p data-lang="en">Review the working build, polish details, and receive full source code.</p></div>
       </div>
     </section>
 
     <div class="contact-box">
-      <h2 data-lang="id">Butuh Website, Scraper, atau Bot?</h2>
-      <h2 data-lang="en">Need a Website, Scraper, or Bot?</h2>
-      <p data-lang="id">Kirim detail singkat kebutuhan Anda via Telegram atau email. Diskusi gratis, estimasi jelas, bisa mulai dari demo cepat.</p>
-      <p data-lang="en">Send a quick brief via Telegram or email. Free initial scoping, clear timeline, and fast working prototype.</p>
+      <h2 data-lang="id">Siap Mulai Proyek Anda?</h2>
+      <h2 data-lang="en">Ready to Start Your Project?</h2>
+      <p data-lang="id">Kirim detail singkat via Telegram atau email. Respon cepat, diskusi gratis, tanpa komitmen di awal.</p>
+      <p data-lang="en">Send a short brief via Telegram or email. Fast response, free initial scoping.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://t.me/usernamesee13" target="_blank" rel="noopener">Chat Telegram (@usernamesee13)</a>
         <a class="btn btn-secondary" href="mailto:rakafardiansyah63@gmail.com">rakafardiansyah63@gmail.com</a>
       </div>
     </div>
+  </main>
 
-    <footer>
-      &copy; 2026 Raka (usersee13) &middot; Built with clean HTML/CSS
-    </footer>
-  </div>
+  <footer>
+    <div class="wrap">&copy; 2026 Raka (usersee13) &middot; Web, Bot &amp; Automation Developer</div>
+  </footer>
+
   <script>
     function toggleLang() {
       document.body.classList.toggle('en');
